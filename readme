@@ -1,0 +1,113 @@
+....What is CI/CD?
+CI (Continuous Integration) is the practice of frequently merging code changes into a shared repository where automated tests are executed.
+CD (Continuous Deployment/Delivery) is the process of automatically validating and deploying code changes to different environments.
+Benefits:
+Faster releases
+Better code quality
+Reduced deployment errors
+Improved team collaboration
+.....Why Deployment Workflow Matters
+A deployment workflow ensures that changes are properly tested and validated before reaching production.
+Advantages:
+Prevents bugs from reaching users
+Reduces downtime
+Maintains system stability
+Provides a structured release process
+Supports large development teams
+.....Problems Without Version Control
+Without GitHub or version control:
+Code can be overwritten accidentally
+No history of changes
+Difficult to identify bugs
+Multiple developers may conflict with each other's work
+No easy rollback mechanism
+Increased risk of production failures
+....GitHub + Salesforce DX + DevOps
+GitHub
+Stores source code
+Tracks changes
+Enables team collaboration
+Supports branching and pull requests
+Salesforce DX
+Modern Salesforce development model
+Source-driven development
+Easy integration with GitHub
+Supports automated deployments
+DevOps
+Combines development and operations practices
+Improves software delivery speed
+Encourages automation and monitoring
+Enhances software reliability
+Deployment Pipeline Thinking
+Why is directly editing production dangerous?
+Direct production changes may cause:
+Bugs affecting thousands of users
+System downtime
+Broken workflows
+Data corruption or loss
+Difficult recovery process
+For a college management system with:
+50,000 students
+500 faculty members
+Multiple administrators
+A small mistake could impact thousands of daily operations.
+Team Collaboration Scenario
+If 10 developers work simultaneously without GitHub and deployment workflows:
+Problems:
+Code conflicts
+Lost changes
+Duplicate work
+Difficult bug tracking
+Unstable releases
+No testing standards
+Lack of accountability
+GitHub branches and deployment pipelines help teams work safely and efficiently.
+CI/CD Workflow Explanation
+1. Developer Writes Code
+New features or fixes are developed.
+2. GitHub Commit
+Changes are stored and tracked in the repository.
+3. Automated Testing
+Tests verify that new changes do not break existing functionality.
+4. Validation
+Deployment checks confirm readiness for release.
+5. Deployment
+Validated code is deployed to target environments.
+6. Production Release
+The final approved version becomes available to users.
+Why Each Step Matters
+Step
+Importance
+Development
+Creates new functionality
+Commit
+Maintains version history
+Testing
+Detects issues early
+Validation
+Ensures deployment readiness
+Deployment
+Moves code safely
+Production Release
+Delivers value to users
+......Enterprise Deployment Risks
+Major risks include:
+Application failures
+Data loss
+Security vulnerabilities
+Downtime
+User dissatisfaction
+Financial losses
+Proper deployment workflows minimize these risks.
+.....Reflection
+Difference Between Writing Code and Engineering Enterprise Software
+Writing Code
+Focuses on creating functionality
+Usually done individually
+Limited scope
+Engineering Enterprise Software
+Focuses on reliability and scalability
+Involves large teams
+Requires testing, deployment, monitoring, and maintenance
+Supports thousands or millions of users
+Enterprise software development is not only about coding; it is about delivering stable, secure, and maintainable systems.
